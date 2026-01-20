@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+My name is Robin, also know as ForRob online. I'm a ✨Creative Developer and I'm currently studying web and mobile developement and design.  
+
+⚡️ [https://forrob.com/portfolio](Go check out my portfolio)
+
 <!--
 **forrobdev/forrobdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
